@@ -1,0 +1,39 @@
+{
+  "siteName": "ДОМ",
+  "siteUrl": "https://murzzsite.github.io/dom-design-mebel",
+  "lang": "ru",
+  "repo": "murzzsite/dom-design-mebel",
+  "ref": "",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Полезные статьи от ДОМ",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "ДОМ",
+    "jobTitle": "",
+    "type": "Organization"
+  },
+  "ctaTitle": "Обсудить ваш вопрос",
+  "ctaText": "Расскажите, что хотите уточнить, через форму на сайте.",
+  "ctaButton": "Перейти к форме",
+  "ctaUrl": "https://murzzsite.github.io/dom-design-mebel/#contact",
+  "disclaimer": "",
+  "telegramNotify": false,
+  "cadenceDays": 7,
+  "homeLatest": 3,
+  "staticPages": [
+    "/"
+  ],
+  "indexNowKey": "5dbe39f0ba8c6b332067644738b40c08",
+  "previewSecret": "50e39d97cbb2da5a",
+  "theme": {
+    "accent": "var(--clr-accent)",
+    "accent-soft": "var(--clr-accent-soft)",
+    "bg": "var(--clr-bg)",
+    "surface": "var(--clr-surface)",
+    "ink": "var(--clr-ink)",
+    "text": "var(--clr-text)",
+    "soft": "var(--clr-text-soft)",
+    "line": "var(--clr-line)"
+  }
+}
